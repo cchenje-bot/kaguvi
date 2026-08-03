@@ -1,0 +1,6 @@
+{
+  "name": "Kaguvi Classifieds",
+  "description": "Kaguvi Classifieds - Zimbabwe's multi-category classifieds marketplace with jobs, accommodation, vehicles, property, electronics, and multi-currency trade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
